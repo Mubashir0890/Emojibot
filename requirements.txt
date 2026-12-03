@@ -1,0 +1,6 @@
+aiogram>=3.13,<4
+aiohttp>=3.9
+asyncpg>=0.29
+Pillow>=10.0
+numpy>=1.26
+imageio-ffmpeg>=0.5
